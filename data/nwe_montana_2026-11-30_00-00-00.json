@@ -208,5 +208,35 @@
     "forecast_data": "933",
     "total_data": "1024",
     "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-11-30 21:46:00",
+    "wind_data": "69",
+    "hydro_data": "230",
+    "thermal_data": "674",
+    "solar_data": "0",
+    "forecast_data": "844",
+    "total_data": "972",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-11-30 22:46:00",
+    "wind_data": "217",
+    "hydro_data": "230",
+    "thermal_data": "677",
+    "solar_data": "0",
+    "forecast_data": "774",
+    "total_data": "1123",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-11-30 23:46:00",
+    "wind_data": "248",
+    "hydro_data": "232",
+    "thermal_data": "584",
+    "solar_data": "0",
+    "forecast_data": "719",
+    "total_data": "1063",
+    "forecast_diff": "0"
   }
 ]
