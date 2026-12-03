@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2026-12-03 00:46:00",
+    "wind_data": "49",
+    "hydro_data": "236",
+    "thermal_data": "696",
+    "solar_data": "0",
+    "forecast_data": "673",
+    "total_data": "980",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-03 01:46:00",
+    "wind_data": "59",
+    "hydro_data": "236",
+    "thermal_data": "694",
+    "solar_data": "0",
+    "forecast_data": "650",
+    "total_data": "988",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-03 02:46:00",
+    "wind_data": "52",
+    "hydro_data": "236",
+    "thermal_data": "694",
+    "solar_data": "0",
+    "forecast_data": "635",
+    "total_data": "981",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-03 03:46:00",
+    "wind_data": "69",
+    "hydro_data": "236",
+    "thermal_data": "703",
+    "solar_data": "0",
+    "forecast_data": "629",
+    "total_data": "1007",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-03 04:46:00",
+    "wind_data": "85",
+    "hydro_data": "237",
+    "thermal_data": "701",
+    "solar_data": "0",
+    "forecast_data": "640",
+    "total_data": "1022",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-03 05:46:00",
+    "wind_data": "92",
+    "hydro_data": "236",
+    "thermal_data": "704",
+    "solar_data": "0",
+    "forecast_data": "687",
+    "total_data": "1031",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-03 06:46:00",
+    "wind_data": "110",
+    "hydro_data": "236",
+    "thermal_data": "682",
+    "solar_data": "0",
+    "forecast_data": "779",
+    "total_data": "1027",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-03 07:46:00",
+    "wind_data": "92",
+    "hydro_data": "235",
+    "thermal_data": "684",
+    "solar_data": "1",
+    "forecast_data": "885",
+    "total_data": "1012",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-03 08:46:00",
+    "wind_data": "92",
+    "hydro_data": "236",
+    "thermal_data": "689",
+    "solar_data": "43",
+    "forecast_data": "910",
+    "total_data": "1060",
+    "forecast_diff": "0"
+  }
+]
