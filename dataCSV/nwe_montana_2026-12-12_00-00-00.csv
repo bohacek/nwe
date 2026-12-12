@@ -1,0 +1,4 @@
+timestamp,wind_data,hydro_data,thermal_data,solar_data,forecast_data,total_data,forecast_diff
+2026-12-12 00:46:00,261,241,572,0,659,1073,0
+2026-12-12 01:46:00,232,242,552,0,632,1025,0
+2026-12-12 02:46:00,236,242,552,0,627,1029,0
