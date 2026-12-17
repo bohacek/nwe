@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2026-12-17 00:46:00",
+    "wind_data": "263",
+    "hydro_data": "232",
+    "thermal_data": "617",
+    "solar_data": "0",
+    "forecast_data": "704",
+    "total_data": "1111",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-17 01:46:00",
+    "wind_data": "213",
+    "hydro_data": "231",
+    "thermal_data": "698",
+    "solar_data": "0",
+    "forecast_data": "680",
+    "total_data": "1141",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-17 02:46:00",
+    "wind_data": "277",
+    "hydro_data": "232",
+    "thermal_data": "692",
+    "solar_data": "0",
+    "forecast_data": "675",
+    "total_data": "1200",
+    "forecast_diff": "0"
+  }
+]
