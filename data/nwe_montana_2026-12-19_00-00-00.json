@@ -1,0 +1,152 @@
+[
+  {
+    "timestamp": "2026-12-19 00:46:00",
+    "wind_data": "308",
+    "hydro_data": "227",
+    "thermal_data": "523",
+    "solar_data": "0",
+    "forecast_data": "658",
+    "total_data": "1057",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 01:46:00",
+    "wind_data": "354",
+    "hydro_data": "228",
+    "thermal_data": "524",
+    "solar_data": "0",
+    "forecast_data": "633",
+    "total_data": "1106",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 02:46:00",
+    "wind_data": "273",
+    "hydro_data": "234",
+    "thermal_data": "522",
+    "solar_data": "0",
+    "forecast_data": "615",
+    "total_data": "1029",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 03:46:00",
+    "wind_data": "264",
+    "hydro_data": "235",
+    "thermal_data": "522",
+    "solar_data": "0",
+    "forecast_data": "602",
+    "total_data": "1021",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 04:46:00",
+    "wind_data": "277",
+    "hydro_data": "234",
+    "thermal_data": "522",
+    "solar_data": "0",
+    "forecast_data": "594",
+    "total_data": "1033",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 05:46:00",
+    "wind_data": "265",
+    "hydro_data": "234",
+    "thermal_data": "665",
+    "solar_data": "0",
+    "forecast_data": "602",
+    "total_data": "1164",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 06:46:00",
+    "wind_data": "224",
+    "hydro_data": "236",
+    "thermal_data": "565",
+    "solar_data": "0",
+    "forecast_data": "659",
+    "total_data": "1025",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 07:46:00",
+    "wind_data": "250",
+    "hydro_data": "236",
+    "thermal_data": "651",
+    "solar_data": "0",
+    "forecast_data": "718",
+    "total_data": "1137",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 08:46:00",
+    "wind_data": "229",
+    "hydro_data": "230",
+    "thermal_data": "699",
+    "solar_data": "4",
+    "forecast_data": "779",
+    "total_data": "1162",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 09:46:00",
+    "wind_data": "279",
+    "hydro_data": "236",
+    "thermal_data": "548",
+    "solar_data": "23",
+    "forecast_data": "813",
+    "total_data": "1086",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 10:46:00",
+    "wind_data": "263",
+    "hydro_data": "236",
+    "thermal_data": "634",
+    "solar_data": "40",
+    "forecast_data": "836",
+    "total_data": "1173",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 11:46:00",
+    "wind_data": "282",
+    "hydro_data": "234",
+    "thermal_data": "612",
+    "solar_data": "31",
+    "forecast_data": "837",
+    "total_data": "1159",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 12:46:00",
+    "wind_data": "245",
+    "hydro_data": "242",
+    "thermal_data": "638",
+    "solar_data": "51",
+    "forecast_data": "831",
+    "total_data": "1176",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 13:46:00",
+    "wind_data": "342",
+    "hydro_data": "234",
+    "thermal_data": "710",
+    "solar_data": "33",
+    "forecast_data": "814",
+    "total_data": "1319",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 14:46:00",
+    "wind_data": "311",
+    "hydro_data": "232",
+    "thermal_data": "699",
+    "solar_data": "53",
+    "forecast_data": "809",
+    "total_data": "1295",
+    "forecast_diff": "0"
+  }
+]
