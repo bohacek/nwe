@@ -148,5 +148,95 @@
     "forecast_data": "809",
     "total_data": "1295",
     "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 15:46:00",
+    "wind_data": "262",
+    "hydro_data": "232",
+    "thermal_data": "700",
+    "solar_data": "2",
+    "forecast_data": "807",
+    "total_data": "1196",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 16:46:00",
+    "wind_data": "304",
+    "hydro_data": "233",
+    "thermal_data": "703",
+    "solar_data": "0",
+    "forecast_data": "823",
+    "total_data": "1240",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 17:46:00",
+    "wind_data": "241",
+    "hydro_data": "231",
+    "thermal_data": "590",
+    "solar_data": "0",
+    "forecast_data": "868",
+    "total_data": "1061",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 18:46:00",
+    "wind_data": "205",
+    "hydro_data": "231",
+    "thermal_data": "540",
+    "solar_data": "0",
+    "forecast_data": "884",
+    "total_data": "975",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 19:46:00",
+    "wind_data": "192",
+    "hydro_data": "231",
+    "thermal_data": "542",
+    "solar_data": "0",
+    "forecast_data": "880",
+    "total_data": "964",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 20:46:00",
+    "wind_data": "173",
+    "hydro_data": "229",
+    "thermal_data": "543",
+    "solar_data": "0",
+    "forecast_data": "853",
+    "total_data": "944",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 21:46:00",
+    "wind_data": "204",
+    "hydro_data": "229",
+    "thermal_data": "659",
+    "solar_data": "0",
+    "forecast_data": "812",
+    "total_data": "1091",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 22:46:00",
+    "wind_data": "167",
+    "hydro_data": "228",
+    "thermal_data": "569",
+    "solar_data": "0",
+    "forecast_data": "752",
+    "total_data": "963",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2026-12-19 23:46:00",
+    "wind_data": "164",
+    "hydro_data": "229",
+    "thermal_data": "635",
+    "solar_data": "0",
+    "forecast_data": "698",
+    "total_data": "1027",
+    "forecast_diff": "0"
   }
 ]
