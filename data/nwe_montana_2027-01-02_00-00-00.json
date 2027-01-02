@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2027-01-02 00:46:00",
+    "wind_data": "182",
+    "hydro_data": "222",
+    "thermal_data": "657",
+    "solar_data": "0",
+    "forecast_data": "680",
+    "total_data": "1060",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2027-01-02 01:46:00",
+    "wind_data": "175",
+    "hydro_data": "223",
+    "thermal_data": "653",
+    "solar_data": "0",
+    "forecast_data": "654",
+    "total_data": "1050",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2027-01-02 02:46:00",
+    "wind_data": "190",
+    "hydro_data": "221",
+    "thermal_data": "548",
+    "solar_data": "0",
+    "forecast_data": "636",
+    "total_data": "958",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2027-01-02 03:46:00",
+    "wind_data": "171",
+    "hydro_data": "221",
+    "thermal_data": "645",
+    "solar_data": "0",
+    "forecast_data": "625",
+    "total_data": "1036",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2027-01-02 04:46:00",
+    "wind_data": "164",
+    "hydro_data": "221",
+    "thermal_data": "620",
+    "solar_data": "0",
+    "forecast_data": "628",
+    "total_data": "1004",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2027-01-02 05:46:00",
+    "wind_data": "156",
+    "hydro_data": "223",
+    "thermal_data": "544",
+    "solar_data": "0",
+    "forecast_data": "645",
+    "total_data": "922",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2027-01-02 06:46:00",
+    "wind_data": "133",
+    "hydro_data": "222",
+    "thermal_data": "608",
+    "solar_data": "0",
+    "forecast_data": "689",
+    "total_data": "962",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2027-01-02 07:46:00",
+    "wind_data": "126",
+    "hydro_data": "222",
+    "thermal_data": "654",
+    "solar_data": "0",
+    "forecast_data": "746",
+    "total_data": "1001",
+    "forecast_diff": "0"
+  },
+  {
+    "timestamp": "2027-01-02 08:46:00",
+    "wind_data": "60",
+    "hydro_data": "223",
+    "thermal_data": "648",
+    "solar_data": "2",
+    "forecast_data": "760",
+    "total_data": "933",
+    "forecast_diff": "0"
+  }
+]
